@@ -30,6 +30,7 @@ Castro Morales Joaquin Mauricio 21580016
 Bryan Caleb Martinez Cavazos 22580076
 Marco Antonio Flores Hernandez 22580045 olaprofe
 Daniela Cervantes Cruz 22580097
+Said Alejandro Hernandez de la Cruz 22580068
 
 
 
